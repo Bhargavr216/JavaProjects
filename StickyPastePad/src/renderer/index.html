@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sticky Copy/Paster</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="title">
+        <div class="appname">Sticky Paste Pad</div>
+        <div class="subtitle">Pinned = stays on top + pastes into browser</div>
+      </div>
+      <button id="pinBtn" class="pin" type="button" aria-pressed="true" title="Pin/Unpin (Always on top)">
+        Pinned
+      </button>
+    </header>
+
+    <main class="content single">
+      <section class="tableWrap" aria-label="Paste table">
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Number</th>
+              <th class="actions">Action</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "sticky-copypaster",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Always-on-top sticky copy/paste snippet pad (pin/unpin).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "42.2.0"
+  }
+}
+
